@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech News</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for social media icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44..."
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Navigation bar that contains main site links and search form -->
+
+        <nav class="nav">
+            <ul> <!-- The list element -->
+                <li><a href="#home">Latest News</a></li>
+                <li><a href="#about">Forum</a></li><!-- For the link to work a separate file has to be made eg home.html with and added here -->
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+
+            <!-- The search form inside the navbar -->
+            <form class="nav-search">
+                <input type="search" placeholder="Search...">
+                <button type="submit">Go</button>
+            </form>
+        </nav>
+
+        <!-- The header section with the main title and the tagline -->
+        <header class="header">
+            <h1>Welcome to Tech News</h1>
+            <h2>Your daily source for the latest in technology</h2>
+        </header>
+
+        <!-- The horizontal ticker for the headlines -->
+        <section class="featured">
+            <div class="breaking-title">Breaking News</div>
+            <div class="news-ticker">
+                <div class="news-track"></div>
+            </div>
+        </section>
+
+        <!--Main content - contains all the articles and the gallery -->
+        <main class="bodycontent content">
+                 <!-- Cards with article previews and expandable content -->
+            <section class="articles">
+                <!-- Single article card -->
+                <div class="article-card">
+                    <h4>AI Revolution</h4>
+                    <p>How artificial intelligence is reshaping software development.</p>
+                    <!-- Hidden extra content that is revealed when you press "Learn more" -->
+                    <div class="article-extra">
+                        <p>
+                            Artificial intelligence is accelerating development through
+                            automation, code generation, and intelligent testing tools.
+                            Teams are shipping faster than ever before.
+                        </p>
+                    </div>
+
+                    <button class="learn-more">Learn more</button>
+                </div>
+
+                <div class="article-card">
+                    <h4>Cybersecurity</h4>
+                    <p>Major data breach exposes millions — what you need to know.</p>
+                    <div class="article-extra">
+                        <p>
+                            Modern cybersecurity focuses on zero-trust architecture,
+                            real-time threat detection, and proactive defense strategies.
+                        </p>
+                    </div>
+                    <button class="learn-more">Learn more</button>
+                </div>
+
+                <div class="article-card">
+                    <h4>Startups</h4>
+                    <p>Top tech startups to watch in 2026.</p>
+                    <div class="article-extra">
+                        <p>
+                            Startups in AI, climate tech, and fintech are attracting
+                            record investments as innovation continues to surge.
+                        </p>
+                    </div>
+                    <button class="learn-more">Learn more</button>
+                </div>
+
+            </section>
+
+            <!-- Image gallery section -->
+            <div class="gallery">
+
+                <div class="gallery-item">
+                    <a target="_blank" href="https://en.wikipedia.org/wiki/NexGen">
+                        <img src="processor.jpg" alt="Computer Chip">
+                    </a>
+                    <div class="desc">Next-Gen Processors</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a target="_blank" href="https://en.wikipedia.org/wiki/Artificial_intelligence">
+                        <img src="AI.jpg" alt="Artificial Intelligence">
+                    </a>
+                    <div class="desc">Artificial Intelligence</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a target="_blank" href="https://simple.wikipedia.org/wiki/Cybersecurity">
+                        <img src="cyber.jpg" alt="Cybersecurity">
+                    </a>
+                    <div class="desc">Cybersecurity</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a target="_blank" href="https://en.wikipedia.org/wiki/Robotics">
+                        <img src="robotics.jpg" alt="Robotics">
+                    </a>
+                    <div class="desc">Robotics & Automation</div>
+                </div>
+
+            </div>
+
+        </main>
+
+        <!-- Footer with FAQ section, social links, and footer note -->
+        <footer class="footer">
+            <!-- FAQ Section -->
+            <section class="faq">
+                <h3 class="faq-title">Frequently Asked Questions</h3>
+
+                <details class="faq-item">
+                    <summary>What is Tech News?</summary>
+                    <p>Tech News is your daily source for the latest updates in technology, innovation, and digital trends.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How often is content updated?</summary>
+                    <p>We update our content daily to ensure you stay informed with the latest tech developments.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Can I submit my own tech news?</summary>
+                    <p>Yes! You can share news tips or articles through our forum or contact page.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Is Tech News free to use?</summary>
+                    <p>Absolutely. All our articles and features are free for everyone.</p>
+                </details>
+            </section>
+
+            <!-- Social media follow links -->
+            <p class="footer-text">Follow us on</p>
+            <div class="social-links">
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+
+            <!-- Footer note -->
+            <p class="footer-note">Thank you for visiting my webpage!</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript for breaking news ticker -->
+    <script src="featuredTicker.js"></script>
+
+</body>
+</html>
